@@ -1,0 +1,13 @@
+﻿venv/
+.venv/
+venv312/
+**/venv/
+**/venv312/
+__pycache__/
+*.pyc
+.env
+.env.*
+node_modules/
+**/node_modules/
+dist/
+**/dist/

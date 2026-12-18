@@ -1,0 +1,7 @@
+flask
+flask-cors
+anthropic
+python-dotenv
+qdrant-client
+fastembed
+gunicorn
